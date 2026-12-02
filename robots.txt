@@ -1,0 +1,15 @@
+# robots.txt for Fechadura Digital RJ
+# https://fdrj.majtecservicos.com.br
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://fdrj.majtecservicos.com.br/sitemap.xml
+
+# Disallow admin/private paths (none for static site)
+# Disallow: /assets/
+# Disallow: /*.json$
+
+# Crawl-delay for polite crawling
+Crawl-delay: 10

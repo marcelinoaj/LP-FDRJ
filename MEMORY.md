@@ -1,0 +1,116 @@
+# Memória do Projeto — LP-FDRJ
+
+## Contexto
+**Data de início:** 01/12/2026
+**Projeto:** Landing Page para Fechadura Digital RJ
+**Marca complementar da:** Majtec Serviços
+**Site atual:** https://fechaduradigitalrj.com.br (blog WordPress)
+**Objetivo:** Substituir/Complementar o blog com landing page de alta conversão para serviços de fechaduras digitais
+
+## Decisões Técnicas
+- [x] **Stack**: HTML + Tailwind via CDN (sem build) → GitHub Pages
+- [x] **Leads**: WhatsApp direto (wa.me/5521982531417)
+- [ ] Paleta de cores refinada (baseada no azul atual #0000ff + verde #28a745)
+- [ ] Tipografia moderna (Inter / Outfit / DM Sans via Google Fonts)
+- [ ] Ícones: Lucide (CDN) ou Heroicons SVG inline
+- [ ] Imagens: Otimizadas (WebP), hospedadas no repo GitHub / Cloudinary free
+
+## LP Atual (fdrj.majtecservicos.com.br) — Análise
+
+### Estrutura Existente (Manter)
+1. **Hero**: Headline + sub + CTA WhatsApp
+2. **Benefícios** (6 cards grid 2-col): Atendimento RJ, instalação limpa, profissionais qualificados, personalizado, suporte pós, parceiros oficiais
+3. **Prova Social**: 5 fotos instalações + 5 depoimentos (nome + cargo)
+4. **Como Funciona** (8 passos numerados): Fotos/perguntas → escolha → agendamento → instalação → limpeza → configuração → ensinamento → NF+garantia
+5. **Diferenciais** (6 cards): Rápido/humanizado, pagamento facilitado (Pix/cartão/parcelado), suporte pós, certificados, parceiros, NF+garantia 12m
+6. **FAQ** (4 itens): Portas antigas, vendem fechaduras, sem energia, área atendimento
+7. **CTA Final**: Headline + WhatsApp
+8. **Footer**: CNPJ, telefone, WhatsApp float fixo
+
+### Design Atual (CSS)
+- Cores: Azul puro #0000ff (header/footer), Verde #28a745 (CTAs), Azul #0d6efd (títulos seção)
+- Tipografia: Arial/sans-serif
+- Grid: 2-col (≥768px) → 1-col (mobile)
+- Cards: #f9f9f9 bg, shadow suave, border-radius 10px
+- WhatsApp float: #25d366, 60px, fixed bottom-right
+
+### Pontos de Melhoria (Design, mantendo estrutura)
+| Área | Atual | Proposta |
+|------|-------|----------|
+| **Paleta** | Azul puro #0000ff (duro) | Azul profissional #0d2d5e / #1e40af + verde confiança #059669 |
+| **Tipografia** | Arial (genérica) | **Inter** ou **Outfit** (Google Fonts) — moderna, legível, variável |
+| **Escala tipográfica** | Pouca hierarquia | Clamp fluida: h1 clamp(2.5rem, 5vw, 3.5rem), h2 clamp(1.75rem, 3vw, 2.25rem) |
+| **Espaçamento** | Fixo (40px/20px) | Scale 4/8/12/16/24/32/48/64 (Tailwind) + rhythm vertical consistente |
+| **Cards** | Estáticos, sem hover | Hover: elevação + sombra colorida; ícones Lucide em vez de emojis |
+| **Badges marcas** | Texto "Yale, Elsys..." | Logos oficiais SVG (cinza → colorido no hover) |
+| **Depoimentos** | 5 fotos pequenas + texto | Carousel responsivo (1 mobile, 2 tablet, 3 desktop) + avatar + estrelas |
+| **Fotos instalações** | 5 thumbs blogspot | Grid masonry lightbox (click → ampliar) |
+| **WhatsApp float** | Cobre conteúdo mobile | Bottom bar mobile (sticky) + float desktop; aria-label |
+| **Acessibilidade** | Contraste azul/branco borderline | WCAG AA: ratios ≥4.5:1; focus-visible rings; skip link |
+| **Performance** | Blogger + JS + imagens não otimizadas | HTML estático, imagens WebP/AVIF, preload hero, lazy-load abaixo do fold |
+| **SEO** | Meta básica | JSON-LD LocalBusiness + Service + Review + FAQPage; sitemap.xml; robots.txt |
+
+## Conteúdo Confirmado
+
+### Serviços Prioritários (maior valor/margem)
+1. **Fechaduras digitais** (instalação, configuração, manutenção, troca de segredo)
+2. **Aquecedores de passagem a gás** (instalação, manutenção, reparo - ABNT NBR 13103)
+3. **Fogões e cooktops** (instalação, conversão gás, reparo)
+4. **Elétrica residencial** (quadros, tomadas, iluminação, aterramento)
+5. **Suportes TV** (fixação, passagem de cabos, organização)
+6. **Painéis/racks** (complementar)
+
+### Marcas Certificadas (badges de autoridade)
+- Intelbras
+- Elsys
+- Papaiz
+- Yale
+- Primebras
+- Kuanttum
+- Ezviz
+
+### Área de Atendimento (Grande Rio)
+- Rio de Janeiro (capital)
+- Niterói
+- Duque de Caxias
+- São João de Meriti
+- Belford Roxo
+- Nilópolis
+- Mesquita
+- Nova Iguaçu
+- Seropédica
+- Itaguaí
+
+### Garantias
+- 3 meses mão de obra (com Nota Fiscal)
+- 12 meses se fechadura vendida/faturada pela Majtec
+- Extensões via credenciamento fabricantes
+
+### Contato Comercial
+- WhatsApp Business: mesmo número da Majtec Serviços
+- Atendimento formal: "Sr./Sra."
+- Pagamentos: Pix, Dinheiro, Cartão, Mercado Pago
+- Horário: Comercial (definir)
+
+## Histórico
+- **01/12/2026**: Projeto iniciado. CLAUDE.md e MEMORY.md criados.
+- **01/12/2026**: LP atual analisada (fdrj.majtecservicos.com.br — Blogger). Estrutura, conteúdo e CSS documentados. Stack definida: HTML + Tailwind CDN → GitHub Pages; Leads via WhatsApp direto.
+
+## Próximos Passos
+1. [x] Definir stack tecnológica (HTML + Tailwind CDN, GitHub Pages, WhatsApp direto)
+2. [x] Definir paleta de cores refinada + tipografia (Inter/Outfit)
+3. [x] Criar `index.html` base com Tailwind CDN + Google Fonts + Lucide icons
+4. [x] Implementar seções na ordem: Hero → Benefícios → Prova Social → Como Funciona → Diferenciais → FAQ → CTA Final → Footer
+5. [x] Adicionar JSON-LD (LocalBusiness, Service, Review, FAQPage)
+6. [x] Criar assets placeholder (logos marcas, thumbs instalações, favicons, manifest)
+7. [x] Criar robots.txt, sitemap.xml, GitHub Actions deploy.yml
+8. [ ] **Corrigir duplicação no index.html** (conteúdo aparece 2x - head + body)
+9. [ ] Testes: Lighthouse, validação HTML, responsivo, acessibilidade
+10. [ ] Deploy GitHub Pages + domínio customizado (fdrj.majtecservicos.com.br)
+
+## Riscos / Pontos de Atenção
+- Não confundir com projeto MagiServe (CRM/ERP) - este é apenas landing page
+- Manter consistência com marca Majtec Serviços
+- Blog WordPress existente em fechaduradigitalrj.com.br - decidir se substitui ou complementa
+- SEO local é crítico (Google Meu Negócio, schema LocalBusiness)
+- WhatsApp é canal principal de conversão - CTA deve ser proeminente
