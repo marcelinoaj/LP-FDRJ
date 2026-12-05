@@ -1093,13 +1093,11 @@
   </div>
 
   <!-- WHATSAPP FLOAT (Desktop) -->
-  <a href="https://wa.me/5521982531417?text=Ol%C3%A1%2C%20tenho%20interesse%20na%20instala%C3%A7%C3%A3o%20de%20uma%20fechadura%20digital."
+  <a href="https://wa.me/5521982531417?text=Ol%C3%A1%2C%20quero%20falar%20com%20um%20especialista%20sobre%20instala%C3%A7%C3%A3o%20de%20fechadura%20digital."
      class="whatsapp-float"
      target="_blank" rel="noopener noreferrer"
      aria-label="Fale conosco no WhatsApp">
-    <svg fill="white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <path d="M12.004 2C6.478 2 2 6.477 2 12c0 2.115.665 4.083 1.919 5.735L2 22l4.392-1.861A9.932 9.932 0 0 0 12.004 22C17.53 22 22 17.523 22 12s-4.47-10-9.996-10h0zM7.6 7.71a.542.542 0 0 1 .388-.178c.1 0 .2.001.288.005.094.004.225-.036.354.27.129.305.44 1.046.479 1.122.039.076.064.165.013.266-.051.1-.076.165-.149.254-.074.088-.157.197-.224.265-.074.076-.151.16-.065.314.086.152.38.626.816 1.015.56.499 1.033.655 1.185.729.151.075.239.063.328-.037.089-.1.38-.44.481-.59.101-.152.202-.127.342-.076.14.051.89.419 1.042.494.152.076.253.113.29.176.038.063.038.91-.215 1.796-.254.886-1.267 1.27-1.781 1.27-.514 0-1.005-.056-1.703-.414-.699-.357-1.407-1.035-1.619-1.263-.212-.229-.619-.828-.738-1.01-.119-.183-.282-.523-.282-1.001 0-.478.296-.71.401-.805.106-.096.236-.127.313-.127z"/>
-    </svg>
+    <i data-lucide="message-square" class="w-7 h-7" aria-hidden="true"></i>
   </a>
 
   <!-- WHATSAPP STICKY BAR (Mobile) -->
@@ -1114,7 +1112,7 @@
 
   <!-- JAVASCRIPT -->
   <script>
-    lucide.createIcons();
+    
 
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightbox-img');
@@ -1134,7 +1132,7 @@
       lightboxImg.alt = 'Instalação ' + (currentIndex + 1) + ' - visualização ampliada';
       lightbox.classList.add('open');
       document.body.style.overflow = 'hidden';
-      lucide.createIcons();
+      
     }
 
     function closeLightbox() {
@@ -1175,7 +1173,7 @@
 
     document.querySelectorAll('.faq-item').forEach(item => {
       item.addEventListener('toggle', () => {
-        lucide.createIcons();
+        
       });
     });
 
@@ -1246,8 +1244,19 @@
       <span>Ligar</span>
     </a>
   </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      if (typeof lucide !== "undefined") {
+        lucide.createIcons();
+      }
+    });
+  </script>
 </body>
 </html>
+
+
+
 
 
 
