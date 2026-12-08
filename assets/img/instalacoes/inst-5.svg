@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="g5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce7f3"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g5)"/>
+  <rect x="150" y="80" width="100" height="140" rx="8" fill="#f472b6" opacity="0.3"/>
+  <rect x="170" y="100" width="60" height="60" rx="6" fill="#ec4899" opacity="0.3"/>
+  <circle cx="200" cy="165" r="15" fill="none" stroke="#db2777" stroke-width="3" stroke-dasharray="4 4"/>
+  <text x="200" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#9d174d" text-anchor="middle">Instalação 5 - Primebras</text>
+</svg>

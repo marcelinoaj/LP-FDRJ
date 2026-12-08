@@ -70,14 +70,21 @@ LP-FDRJ/
 ```
 
 ## Checklist de Entrega
-- [ ] `index.html` válido (W3C Validator)
-- [ ] Preview local funcionando (`npx serve` ou VS Code Live Server)
-- [ ] Deploy GitHub Pages ativo (fdrj.majtecservicos.com.br)
-- [ ] Analytics configurado (GA4 G-9S7NT55ZN8 + Meta Pixel 1332948245019089 — migrar do Blogger)
-- [ ] WhatsApp CTAs testados (abre app nativo com mensagem correta)
-- [ ] JSON-LD validado (Rich Results Test / Schema Markup Validator)
+- [x] `index.html` estruturado e completo (todas as 9 seções)
+- [x] Assets reais integrados (6 fotos WebP, logo Majtec favicons/og-image, hero illustration)
+- [x] JSON-LD implementado (LocalBusiness, Service, Review, FAQPage)
+- [x] SEO técnico: meta tags, Open Graph, Twitter Cards, robots.txt, sitemap.xml
+- [x] GitHub Actions deploy.yml configurado (branch master)
+- [x] Analytics: GA4 (G-9S7NT55ZN8) + Meta Pixel (1332948245019089)
+- [x] WhatsApp CTAs: float desktop + sticky bar mobile + links pré-preenchidos
+- [x] Acessibilidade: skip link, focus-visible, ARIA labels, prefers-reduced-motion
+- [ ] Preview local testado (`npx serve` ou VS Code Live Server)
+- [ ] Validação W3C Validator
 - [ ] Lighthouse > 90 (Performance, Accessibility, Best Practices, SEO)
 - [ ] Responsivo testado (320px, 768px, 1024px, 1440px)
 - [ ] Acessibilidade: axe-core / WAVE sem erros críticos
-- [ ] Imagens otimizadas (WebP, <100KB cada, lazy-load)
+- [ ] Imagens otimizadas (WebP, <100KB cada, lazy-load) - **verificar tamanhos**
+- [ ] JSON-LD validado (Rich Results Test / Schema Markup Validator)
+- [ ] Deploy GitHub Pages ativo (fdrj.majtecservicos.com.br)
 - [ ] Domínio customizado configurado + HTTPS
+- [ ] Google Search Console + Google Meu Negócio configurados

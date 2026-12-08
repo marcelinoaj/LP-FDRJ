@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#d1d5db"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g1)"/>
+  <rect x="150" y="80" width="100" height="140" rx="8" fill="#9ca3af" opacity="0.5"/>
+  <rect x="170" y="100" width="60" height="60" rx="6" fill="#6b7280" opacity="0.3"/>
+  <circle cx="200" cy="165" r="15" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="4 4"/>
+  <text x="200" y="250" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">Instalação 1 - Yale</text>
+</svg>

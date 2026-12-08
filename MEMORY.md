@@ -10,10 +10,10 @@
 ## Decisões Técnicas
 - [x] **Stack**: HTML + Tailwind via CDN (sem build) → GitHub Pages
 - [x] **Leads**: WhatsApp direto (wa.me/5521982531417)
-- [ ] Paleta de cores refinada (baseada no azul atual #0000ff + verde #28a745)
-- [ ] Tipografia moderna (Inter / Outfit / DM Sans via Google Fonts)
-- [ ] Ícones: Lucide (CDN) ou Heroicons SVG inline
-- [ ] Imagens: Otimizadas (WebP), hospedadas no repo GitHub / Cloudinary free
+- [x] **Paleta de cores refinada**: Azul profissional #0d2d5e / #1e40af + verde confiança #059669 / #22c55e
+- [x] **Tipografia moderna**: Inter (UI) + Outfit (Headings) via Google Fonts
+- [x] **Ícones**: Lucide (CDN)
+- [x] **Imagens**: Otimizadas (WebP), hospedadas no repo GitHub
 
 ## LP Atual (fdrj.majtecservicos.com.br) — Análise
 
@@ -95,6 +95,7 @@
 ## Histórico
 - **01/12/2026**: Projeto iniciado. CLAUDE.md e MEMORY.md criados.
 - **01/12/2026**: LP atual analisada (fdrj.majtecservicos.com.br — Blogger). Estrutura, conteúdo e CSS documentados. Stack definida: HTML + Tailwind CDN → GitHub Pages; Leads via WhatsApp direto.
+- **08/12/2026**: Assets reais integrados — 6 fotos de instalações convertidas para WebP (thumbs 400x400 + full 1200px), logo Majtec convertida para favicons (16/32/48/180px), og-image (1200x630), hero illustration, site.webmanifest atualizado. HTML atualizado para referenciar WebP. Deploy.yml corrigido (branch master). Sitemap.xml atualizado (2026-12-08). Hero illustration integrada no Hero section.
 
 ## Próximos Passos
 1. [x] Definir stack tecnológica (HTML + Tailwind CDN, GitHub Pages, WhatsApp direto)
@@ -104,9 +105,11 @@
 5. [x] Adicionar JSON-LD (LocalBusiness, Service, Review, FAQPage)
 6. [x] Criar assets placeholder (logos marcas, thumbs instalações, favicons, manifest)
 7. [x] Criar robots.txt, sitemap.xml, GitHub Actions deploy.yml
-8. [ ] **Corrigir duplicação no index.html** (conteúdo aparece 2x - head + body)
-9. [ ] Testes: Lighthouse, validação HTML, responsivo, acessibilidade
+8. [x] **Integrar assets reais** (fotos instalações WebP, logo Majtec favicons/og-image, hero illustration)
+9. [ ] Testes: Lighthouse, validação HTML (W3C), responsivo (320/768/1024/1440), acessibilidade (axe-core/WAVE)
 10. [ ] Deploy GitHub Pages + domínio customizado (fdrj.majtecservicos.com.br)
+11. [ ] Configurar Google Search Console + Google Meu Negócio
+12. [ ] Validar JSON-LD no Rich Results Test
 
 ## Riscos / Pontos de Atenção
 - Não confundir com projeto MagiServe (CRM/ERP) - este é apenas landing page

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d2d5e"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <circle cx="600" cy="280" r="80" fill="rgba(255,255,255,0.1)"/>
+  <path d="M600 220 L600 280 M560 280 L640 280" stroke="white" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="600" cy="340" r="20" fill="none" stroke="white" stroke-width="4" opacity="0.9"/>
+  <circle cx="600" cy="340" r="7" fill="white" opacity="0.9"/>
+  <text x="600" y="420" font-family="system-ui, sans-serif" font-size="48" font-weight="700" fill="white" text-anchor="middle">Fechadura Digital RJ</text>
+  <text x="600" y="480" font-family="system-ui, sans-serif" font-size="24" font-weight="400" fill="rgba(255,255,255,0.8)" text-anchor="middle">Instalação Profissional no Rio de Janeiro e Grande Rio</text>
+  <rect x="500" y="520" width="200" height="4" rx="2" fill="url(#accentGrad)" opacity="0.6"/>
+  <text x="600" y="580" font-family="system-ui, sans-serif" font-size="18" font-weight="500" fill="rgba(255,255,255,0.7)" text-anchor="middle">Parceiros: Yale · Elsys · Papaiz · Intelbras · Primebras · Kuanttum · Ezviz</text>
+</svg>

@@ -1,20 +1,30 @@
 {
-  "name": "Fechadura Digital RJ",
-  "short_name": "FDRJ",
-  "description": "Instalação de fechaduras digitais e eletrônicas no Rio de Janeiro e Grande Rio. Profissionais certificados, garantia de 3 a 12 meses.",
+  "name": "Fechadura Digital RJ - Majtec Serviços",
+  "short_name": "Fechadura Digital RJ",
+  "description": "Instalação de fechaduras digitais e eletrônicas no Rio de Janeiro e Grande Rio",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#0d2d5e",
   "theme_color": "#0d2d5e",
   "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "/assets/img/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
       "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/img/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
     }
-  ],
-  "categories": ["business", "utilities"],
-  "lang": "pt-BR"
+  ]
 }
