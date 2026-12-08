@@ -5,7 +5,3 @@ localhost--*.report.json
 
 # Duplicate manifests
 manifest.json
-
-# Empty placeholder directories
-assets/img/depoimentos/
-assets/img/hero/
