@@ -18,12 +18,12 @@
 ## LP Atual (fdrj.majtecservicos.com.br) — Análise
 
 ### Estrutura Existente (Manter)
-1. **Hero**: Headline + sub + CTA WhatsApp
+1. **Hero**: Headline + sub + CTA WhatsApp + ilustração SVG profissional
 2. **Benefícios** (6 cards grid 2-col): Atendimento RJ, instalação limpa, profissionais qualificados, personalizado, suporte pós, parceiros oficiais
-3. **Prova Social**: 5 fotos instalações + 5 depoimentos (nome + cargo)
+3. **Prova Social**: **5 fotos instalações** (grid 5 cols desktop) + 5 depoimentos carousel
 4. **Como Funciona** (8 passos numerados): Fotos/perguntas → escolha → agendamento → instalação → limpeza → configuração → ensinamento → NF+garantia
-5. **Diferenciais** (6 cards): Rápido/humanizado, pagamento facilitado (Pix/cartão/parcelado), suporte pós, certificados, parceiros, NF+garantia 12m
-6. **FAQ** (4 itens): Portas antigas, vendem fechaduras, sem energia, área atendimento
+5. **Diferenciais** (6 cards): Rápido/humanizado, pagamento facilitado (Pix/cartão/parcelado), suporte pós, certificados, parceiros, NF+garantia **6m**
+6. **FAQ** (5 itens): Portas antigas, vendem fechaduras, sem energia, área atendimento, tempo instalação
 7. **CTA Final**: Headline + WhatsApp
 8. **Footer**: CNPJ, telefone, WhatsApp float fixo
 
@@ -53,12 +53,14 @@
 ## Conteúdo Confirmado
 
 ### Serviços Prioritários (maior valor/margem)
-1. **Fechaduras digitais** (instalação, configuração, manutenção, troca de segredo)
+1. **Fechaduras digitais** (instalação, configuração, **troca de segredo**)
 2. **Aquecedores de passagem a gás** (instalação, manutenção, reparo - ABNT NBR 13103)
 3. **Fogões e cooktops** (instalação, conversão gás, reparo)
 4. **Elétrica residencial** (quadros, tomadas, iluminação, aterramento)
 5. **Suportes TV** (fixação, passagem de cabos, organização)
 6. **Painéis/racks** (complementar)
+
+> **Nota:** Majtec **não realiza manutenção** de fechaduras digitais — apenas instalação, configuração e troca de segredo.
 
 ### Marcas Certificadas (badges de autoridade)
 - Intelbras
@@ -83,7 +85,7 @@
 
 ### Garantias
 - 3 meses mão de obra (com Nota Fiscal)
-- 12 meses se fechadura vendida/faturada pela Majtec
+- **6 meses** se fechadura vendida/faturada pela Majtec
 - Extensões via credenciamento fabricantes
 
 ### Contato Comercial
@@ -95,7 +97,14 @@
 ## Histórico
 - **01/12/2026**: Projeto iniciado. CLAUDE.md e MEMORY.md criados.
 - **01/12/2026**: LP atual analisada (fdrj.majtecservicos.com.br — Blogger). Estrutura, conteúdo e CSS documentados. Stack definida: HTML + Tailwind CDN → GitHub Pages; Leads via WhatsApp direto.
-- **08/12/2026**: Assets reais integrados — 6 fotos de instalações convertidas para WebP (thumbs 400x400 + full 1200px), logo Majtec convertida para favicons (16/32/48/180px), og-image (1200x630), hero illustration, site.webmanifest atualizado. HTML atualizado para referenciar WebP. Deploy.yml corrigido (branch master). Sitemap.xml atualizado (2026-12-08). Hero illustration integrada no Hero section.
+- **08/12/2026**: Assets reais integrados — 6 fotos de instalações convertidas para WebP (thumbs 400x400 + full ≤1000px, todos <100KB), logo Majtec convertida para favicons (16/32/48/180px), og-image (1200x630), hero illustration SVG profissional, site.webmanifest atualizado. HTML atualizado para referenciar WebP. Deploy.yml corrigido (branch master). Sitemap.xml atualizado (2026-12-08).
+- **08/12/2026 (ajustes)**: 
+  - Hero illustration substituída por SVG profissional (fechadura digital em porta, vetorial, animada)
+  - **Removida 6ª foto** do grid Instalações Reais (mantidas 5 fotos)
+  - **Todas as referências a 12 meses → 6 meses** (meta description, JSON-LD, Hero stats, Como Funciona, Diferenciais, FAQ)
+  - **Removido FAQ** "Fazem manutenção?" (Majtec não faz manutenção, só instalação)
+  - Texto "Suporte Pós-Instalação" ajustado: "manutenção" → "orientação"
+  - JSON-LD FAQPage sincronizado (5 perguntas)
 
 ## Próximos Passos
 1. [x] Definir stack tecnológica (HTML + Tailwind CDN, GitHub Pages, WhatsApp direto)

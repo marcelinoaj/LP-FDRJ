@@ -71,19 +71,21 @@ LP-FDRJ/
 
 ## Checklist de Entrega
 - [x] `index.html` estruturado e completo (todas as 9 seções)
-- [x] Assets reais integrados (6 fotos WebP, logo Majtec favicons/og-image, hero illustration)
-- [x] JSON-LD implementado (LocalBusiness, Service, Review, FAQPage)
+- [x] Assets reais integrados (**5 fotos WebP** instalações, logo Majtec favicons/og-image, **hero illustration SVG profissional**)
+- [x] JSON-LD implementado (LocalBusiness, Service, Review, **FAQPage 5 itens**)
 - [x] SEO técnico: meta tags, Open Graph, Twitter Cards, robots.txt, sitemap.xml
 - [x] GitHub Actions deploy.yml configurado (branch master)
 - [x] Analytics: GA4 (G-9S7NT55ZN8) + Meta Pixel (1332948245019089)
 - [x] WhatsApp CTAs: float desktop + sticky bar mobile + links pré-preenchidos
 - [x] Acessibilidade: skip link, focus-visible, ARIA labels, prefers-reduced-motion
+- [x] **Garantia unificada: 6 meses** (era 12m) em todo o site + JSON-LD
+- [x] **Sem menção a manutenção** (Majtec só instala/configura/troca segredo)
 - [ ] Preview local testado (`npx serve` ou VS Code Live Server)
 - [ ] Validação W3C Validator
 - [ ] Lighthouse > 90 (Performance, Accessibility, Best Practices, SEO)
 - [ ] Responsivo testado (320px, 768px, 1024px, 1440px)
 - [ ] Acessibilidade: axe-core / WAVE sem erros críticos
-- [ ] Imagens otimizadas (WebP, <100KB cada, lazy-load) - **verificar tamanhos**
+- [ ] Imagens otimizadas (WebP, <100KB cada, lazy-load) ✅ **confirmado**
 - [ ] JSON-LD validado (Rich Results Test / Schema Markup Validator)
 - [ ] Deploy GitHub Pages ativo (fdrj.majtecservicos.com.br)
 - [ ] Domínio customizado configurado + HTTPS
