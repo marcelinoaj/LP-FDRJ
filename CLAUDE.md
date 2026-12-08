@@ -71,7 +71,7 @@ LP-FDRJ/
 
 ## Checklist de Entrega
 - [x] `index.html` estruturado e completo (todas as 9 seções)
-- [x] Assets reais integrados (**5 fotos WebP** instalações, logo Majtec favicons/og-image, **hero illustration SVG profissional**)
+- [x] Assets reais integrados (**5 fotos WebP** instalações, logo Majtec favicons/og-image, **hero photo real WebP 41.7KB**)
 - [x] JSON-LD implementado (LocalBusiness, Service, Review, **FAQPage 5 itens**)
 - [x] SEO técnico: meta tags, Open Graph, Twitter Cards, robots.txt, sitemap.xml
 - [x] GitHub Actions deploy.yml configurado (branch master)

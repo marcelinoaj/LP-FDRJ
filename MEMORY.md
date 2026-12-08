@@ -99,7 +99,7 @@
 - **01/12/2026**: LP atual analisada (fdrj.majtecservicos.com.br — Blogger). Estrutura, conteúdo e CSS documentados. Stack definida: HTML + Tailwind CDN → GitHub Pages; Leads via WhatsApp direto.
 - **08/12/2026**: Assets reais integrados — 6 fotos de instalações convertidas para WebP (thumbs 400x400 + full ≤1000px, todos <100KB), logo Majtec convertida para favicons (16/32/48/180px), og-image (1200x630), hero illustration SVG profissional, site.webmanifest atualizado. HTML atualizado para referenciar WebP. Deploy.yml corrigido (branch master). Sitemap.xml atualizado (2026-12-08).
 - **08/12/2026 (ajustes)**: 
-  - Hero illustration substituída por SVG profissional (fechadura digital em porta, vetorial, animada)
+  - Hero illustration: **foto real da entrada** (EntradafechaduraDigitalMajtecServicos.png → WebP 800px, 41.7 KB) substituindo SVG
   - **Removida 6ª foto** do grid Instalações Reais (mantidas 5 fotos)
   - **Todas as referências a 12 meses → 6 meses** (meta description, JSON-LD, Hero stats, Como Funciona, Diferenciais, FAQ)
   - **Removido FAQ** "Fazem manutenção?" (Majtec não faz manutenção, só instalação)
