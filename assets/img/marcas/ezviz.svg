@@ -1,3 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80">
-  <text x="100" y="50" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="middle">EZVIZ</text>
+<svg width="200" height="80" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ezviz Logo - Blue/White -->
+  <defs>
+    <linearGradient id="ezvizGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0066FF"/>
+      <stop offset="100%" stop-color="#0099FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Ezviz icon - Camera/Eye shape -->
+  <ellipse cx="30" cy="40" rx="20" ry="18" fill="url(#ezvizGrad)"/>
+  <ellipse cx="30" cy="40" rx="12" ry="10" fill="#0044CC"/>
+  <circle cx="30" cy="40" r="5" fill="white"/>
+  <!-- Ezviz text -->
+  <text x="62" y="48" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" fill="#0066FF" letter-spacing="0.5">EZVIZ</text>
+  <text x="62" y="62" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" fill="#0099FF" letter-spacing="2">BY HIKVISION</text>
 </svg>

@@ -1,3 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80">
-  <text x="100" y="50" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="middle">PRIMEBRAS</text>
+<svg width="200" height="80" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Primebras Logo - Green/Blue -->
+  <defs>
+    <linearGradient id="primebrasGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#007A33"/>
+      <stop offset="100%" stop-color="#009944"/>
+    </linearGradient>
+  </defs>
+  <!-- Primebras icon - P with shield -->
+  <circle cx="30" cy="40" r="22" fill="url(#primebrasGrad)"/>
+  <text x="30" y="48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="900" fill="white" text-anchor="middle" letter-spacing="-1">P</text>
+  <!-- Primebras text -->
+  <text x="65" y="48" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#007A33" letter-spacing="0.5">PRIMEBRAS</text>
+  <text x="65" y="62" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" fill="#009944" letter-spacing="1.5">FECHADURAS</text>
 </svg>

@@ -1054,14 +1054,14 @@
           </div>
           <div>
             <h3 class="font-heading text-lg font-semibold mb-4">Marcas Parceiras</h3>
-            <div class="flex flex-wrap gap-3" role="list" aria-label="Marcas parceiras no rodapé">
-              <span class="text-primary-300 text-sm" role="listitem">Yale</span>
-              <span class="text-primary-300 text-sm" role="listitem">Elsys</span>
-              <span class="text-primary-300 text-sm" role="listitem">Papaiz</span>
-              <span class="text-primary-300 text-sm" role="listitem">Intelbras</span>
-              <span class="text-primary-300 text-sm" role="listitem">Primebras</span>
-              <span class="text-primary-300 text-sm" role="listitem">Kuanttum</span>
-              <span class="text-primary-300 text-sm" role="listitem">Ezviz</span>
+            <div class="flex flex-wrap items-center gap-4" role="list" aria-label="Marcas parceiras no rodapé">
+              <img src="assets/img/marcas/yale.svg" alt="Yale" class="brand-logo h-6" loading="lazy" role="listitem">
+              <img src="assets/img/marcas/elsys.svg" alt="Elsys" class="brand-logo h-6" loading="lazy" role="listitem">
+              <img src="assets/img/marcas/papaiz.svg" alt="Papaiz" class="brand-logo h-6" loading="lazy" role="listitem">
+              <img src="assets/img/marcas/intelbras.svg" alt="Intelbras" class="brand-logo h-6" loading="lazy" role="listitem">
+              <img src="assets/img/marcas/primebras.svg" alt="Primebras" class="brand-logo h-6" loading="lazy" role="listitem">
+              <img src="assets/img/marcas/kuanttum.svg" alt="Kuanttum" class="brand-logo h-6" loading="lazy" role="listitem">
+              <img src="assets/img/marcas/ezviz.svg" alt="Ezviz" class="brand-logo h-6" loading="lazy" role="listitem">
             </div>
           </div>
         </div>
@@ -1207,13 +1207,14 @@
     }
   </script>
 
-  <!-- Analytics (GA4 + Meta Pixel - migrar do Blogger) -->
+  <!-- Analytics (GA4 + Google Ads + Meta Pixel) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9S7NT55ZN8"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-9S7NT55ZN8');
+    gtag('config', 'AW-11471155723');
   </script>
   <script>
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -1225,6 +1226,29 @@
     fbq('track', 'PageView');
   </script>
   <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1332948245019089&ev=PageView&noscript=1"/></noscript>
+
+  <!-- Google Ads Conversion Tracking - WhatsApp Clicks -->
+  <script>
+    function trackWhatsAppClick() {
+      gtag('event', 'phone_call', {
+        'send_to': 'AW-11471155723',
+        'event_category': 'lead',
+        'event_label': 'whatsapp_click'
+      });
+      // Also track in GA4
+      gtag('event', 'contact', {
+        'method': 'whatsapp',
+        'send_to': 'G-9S7NT55ZN8'
+      });
+    }
+
+    // Track all WhatsApp links
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+        link.addEventListener('click', trackWhatsAppClick);
+      });
+    });
+  </script>
 
   <!-- Mobile Sticky CTA Bar -->
   <div class="sticky-cta" role="region" aria-label="Ação rápida">

@@ -1,3 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80">
-  <text x="100" y="50" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#6b7280" text-anchor="middle" dominant-baseline="middle">YALE</text>
+<svg width="200" height="80" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Yale Logo - Official brand colors -->
+  <defs>
+    <linearGradient id="yaleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00356B"/>
+      <stop offset="100%" stop-color="#0056A0"/>
+    </linearGradient>
+  </defs>
+  <!-- Yale Lock icon -->
+  <path d="M20 35 L20 25 C20 16.7 26.7 10 35 10 L65 10 C73.3 10 80 16.7 80 25 L80 35 L80 55 C80 63.3 73.3 70 65 70 L35 70 C26.7 70 20 63.3 20 55 L20 35 Z" fill="url(#yaleGrad)" stroke="#00356B" stroke-width="2"/>
+  <rect x="30" y="25" width="40" height="25" rx="3" fill="#00356B"/>
+  <rect x="42" y="30" width="16" height="15" rx="2" fill="#FFD700"/>
+  <!-- Yale text -->
+  <text x="95" y="48" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#00356B" letter-spacing="1">YALE</text>
+  <text x="95" y="62" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="600" fill="#0056A0" letter-spacing="2">HOME SECURITY</text>
 </svg>
