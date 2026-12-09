@@ -30,14 +30,21 @@
   <link rel="manifest" href="assets/img/icons/site.webmanifest">
   <meta name="theme-color" content="#0d2d5e">
 
-  <!-- Preconnect para fonts e CDN -->
+  <!-- Preconnect para fonts, CDN e analytics -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://unpkg.com">
   <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <link rel="preconnect" href="https://connect.facebook.net" crossorigin>
+  <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
 
-  <!-- Google Fonts: Inter (UI) + Outfit (Headings) -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Preload Hero Image (LCP) -->
+  <link rel="preload" as="image" href="assets/img/hero/hero-illustration.webp" fetchpriority="high">
+
+  <!-- Google Fonts: Inter (UI) + Outfit (Headings) - font-display:swap via media hack -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet"></noscript>
 
   <!-- Tailwind CDN (Play CDN) -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -598,7 +605,8 @@
                class="w-full h-auto drop-shadow-2xl animate-fade-in-up rounded-xl"
                style="animation-delay: 0.6s;"
                loading="eager"
-               width="800" height="600">
+               fetchpriority="high"
+               width="800" height="450">
         </div>
       </div>
     </div>
@@ -673,13 +681,13 @@
             </div>
             <h3 class="font-heading text-xl font-semibold text-gray-900 mb-4">Parceiros Oficiais Certificados</h3>
             <div class="flex flex-wrap items-center justify-center gap-4" role="list" aria-label="Marcas parceiras oficiais">
-              <img src="assets/img/marcas/yale.svg" alt="Yale" class="brand-logo h-8" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/elsys.svg" alt="Elsys" class="brand-logo h-8" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/papaiz.svg" alt="Papaiz" class="brand-logo h-8" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/intelbras.svg" alt="Intelbras" class="brand-logo h-8" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/primebras.svg" alt="Primebras" class="brand-logo h-8" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/kuanttum.svg" alt="Kuanttum" class="brand-logo h-8" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/ezviz.svg" alt="Ezviz" class="brand-logo h-8" loading="lazy" role="listitem">
+              <img src="assets/img/marcas/yale.svg" alt="Yale" class="brand-logo h-8" loading="lazy" role="listitem" width="80" height="80">
+              <img src="assets/img/marcas/elsys.svg" alt="Elsys" class="brand-logo h-8" loading="lazy" role="listitem" width="80" height="80">
+              <img src="assets/img/marcas/papaiz.svg" alt="Papaiz" class="brand-logo h-8" loading="lazy" role="listitem" width="80" height="80">
+              <img src="assets/img/marcas/intelbras.svg" alt="Intelbras" class="brand-logo h-8" loading="lazy" role="listitem" width="80" height="80">
+              <img src="assets/img/marcas/primebras.svg" alt="Primebras" class="brand-logo h-8" loading="lazy" role="listitem" width="80" height="80">
+              <img src="assets/img/marcas/kuanttum.svg" alt="Kuanttum" class="brand-logo h-8" loading="lazy" role="listitem" width="80" height="80">
+              <img src="assets/img/marcas/ezviz.svg" alt="Ezviz" class="brand-logo h-8" loading="lazy" role="listitem" width="80" height="80">
             </div>
           </article>
         </div>
@@ -698,31 +706,31 @@
 
         <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 mb-16" role="list" aria-label="Fotos de instalações reais">
           <article class="group relative aspect-square rounded-xl overflow-hidden bg-gray-100 cursor-pointer install-thumb" role="listitem" tabindex="0" data-index="0" aria-label="Ver instalação 1 em tamanho maior">
-            <img src="assets/img/instalacoes/1-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            <img src="assets/img/instalacoes/1-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" width="400" height="400">
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
               <span class="text-white text-sm font-medium">Ver amplo</span>
             </div>
           </article>
           <article class="group relative aspect-square rounded-xl overflow-hidden bg-gray-100 cursor-pointer install-thumb" role="listitem" tabindex="0" data-index="1" aria-label="Ver instalação 2 em tamanho maior">
-            <img src="assets/img/instalacoes/2-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            <img src="assets/img/instalacoes/2-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" width="400" height="400">
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
               <span class="text-white text-sm font-medium">Ver amplo</span>
             </div>
           </article>
           <article class="group relative aspect-square rounded-xl overflow-hidden bg-gray-100 cursor-pointer install-thumb" role="listitem" tabindex="0" data-index="2" aria-label="Ver instalação 3 em tamanho maior">
-            <img src="assets/img/instalacoes/3-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            <img src="assets/img/instalacoes/3-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" width="400" height="400">
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
               <span class="text-white text-sm font-medium">Ver amplo</span>
             </div>
           </article>
           <article class="group relative aspect-square rounded-xl overflow-hidden bg-gray-100 cursor-pointer install-thumb" role="listitem" tabindex="0" data-index="3" aria-label="Ver instalação 4 em tamanho maior">
-            <img src="assets/img/instalacoes/4-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            <img src="assets/img/instalacoes/4-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" width="400" height="400">
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
               <span class="text-white text-sm font-medium">Ver amplo</span>
             </div>
           </article>
           <article class="group relative aspect-square rounded-xl overflow-hidden bg-gray-100 cursor-pointer install-thumb" role="listitem" tabindex="0" data-index="4" aria-label="Ver instalação 5 em tamanho maior">
-            <img src="assets/img/instalacoes/5-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
+            <img src="assets/img/instalacoes/5-thumb.webp" alt="" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" width="400" height="400">
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
               <span class="text-white text-sm font-medium">Ver amplo</span>
             </div>
@@ -1056,13 +1064,13 @@
           <div>
             <h3 class="font-heading text-lg font-semibold mb-4">Marcas Parceiras</h3>
             <div class="flex flex-wrap items-center gap-4" role="list" aria-label="Marcas parceiras no rodapé">
-              <img src="assets/img/marcas/yale.svg" alt="Yale" class="brand-logo h-6" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/elsys.svg" alt="Elsys" class="brand-logo h-6" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/papaiz.svg" alt="Papaiz" class="brand-logo h-6" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/intelbras.svg" alt="Intelbras" class="brand-logo h-6" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/primebras.svg" alt="Primebras" class="brand-logo h-6" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/kuanttum.svg" alt="Kuanttum" class="brand-logo h-6" loading="lazy" role="listitem">
-              <img src="assets/img/marcas/ezviz.svg" alt="Ezviz" class="brand-logo h-6" loading="lazy" role="listitem">
+              <img src="assets/img/marcas/yale.svg" alt="Yale" class="brand-logo h-6" loading="lazy" role="listitem" width="60" height="60">
+              <img src="assets/img/marcas/elsys.svg" alt="Elsys" class="brand-logo h-6" loading="lazy" role="listitem" width="60" height="60">
+              <img src="assets/img/marcas/papaiz.svg" alt="Papaiz" class="brand-logo h-6" loading="lazy" role="listitem" width="60" height="60">
+              <img src="assets/img/marcas/intelbras.svg" alt="Intelbras" class="brand-logo h-6" loading="lazy" role="listitem" width="60" height="60">
+              <img src="assets/img/marcas/primebras.svg" alt="Primebras" class="brand-logo h-6" loading="lazy" role="listitem" width="60" height="60">
+              <img src="assets/img/marcas/kuanttum.svg" alt="Kuanttum" class="brand-logo h-6" loading="lazy" role="listitem" width="60" height="60">
+              <img src="assets/img/marcas/ezviz.svg" alt="Ezviz" class="brand-logo h-6" loading="lazy" role="listitem" width="60" height="60">
             </div>
           </div>
         </div>
@@ -1132,9 +1140,11 @@
       currentIndex = index;
       lightboxImg.src = images[currentIndex];
       lightboxImg.alt = 'Instalação ' + (currentIndex + 1) + ' - visualização ampliada';
+      lightboxImg.width = 1000;
+      lightboxImg.height = 750;
       lightbox.classList.add('open');
       document.body.style.overflow = 'hidden';
-      
+
     }
 
     function closeLightbox() {
@@ -1146,6 +1156,8 @@
       currentIndex = (currentIndex + dir + images.length) % images.length;
       lightboxImg.src = images[currentIndex];
       lightboxImg.alt = 'Instalação ' + (currentIndex + 1) + ' - visualização ampliada';
+      lightboxImg.width = 1000;
+      lightboxImg.height = 750;
     }
 
     thumbs.forEach((thumb, index) => {
