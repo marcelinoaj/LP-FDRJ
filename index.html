@@ -1073,6 +1073,7 @@
             <a href="#como-funciona" class="text-primary-400 text-sm hover:underline">Como Funciona</a>
             <a href="politica-privacidade.html" class="text-primary-400 text-sm hover:underline">Política de Privacidade</a>
             <a href="termos-uso.html" class="text-primary-400 text-sm hover:underline">Termos de Uso</a>
+            <button id="cookie-reopen" class="text-primary-400 text-sm hover:underline bg-transparent border-0 p-0" aria-label="Gerenciar preferências de cookies">Preferências de Cookies</button>
           </nav>
         </div>
       </div>
@@ -1280,58 +1281,54 @@
     </a>
   </div>
 
-  <!-- Cookie Consent Banner (LGPD) -->
-  <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-gray-200 shadow-lg transform translate-y-full transition-transform duration-300 lg:max-w-xl lg:bottom-6 lg:right-6 lg:rounded-xl lg:shadow-2xl lg:border lg:translate-y-0" role="dialog" aria-label="Consentimento de cookies" aria-describedby="cookie-desc" hidden>
-    <div class="p-4 sm:p-6 max-w-7xl mx-auto">
-      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-        <div class="flex items-start gap-3 flex-1">
-          <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-primary-100 flex items-center justify-center mt-0.5" aria-hidden="true">
-            <i data-lucide="shield-check" class="w-5 h-5 text-primary-700"></i>
-          </div>
+  <!-- Cookie Consent Banner (LGPD) - Discreto -->
+  <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-gray-200 shadow-lg transform translate-y-full transition-transform duration-300 lg:max-w-xs lg:bottom-4 lg:right-4 lg:rounded-lg lg:shadow-xl lg:border lg:translate-y-0" role="dialog" aria-label="Consentimento de cookies" aria-describedby="cookie-desc" hidden>
+    <div class="p-3 max-w-7xl mx-auto">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+        <div class="flex items-center gap-2 flex-1 min-w-0">
           <div>
-            <h3 class="font-heading text-base font-semibold text-gray-900">Valorizamos sua privacidade</h3>
-            <p id="cookie-desc" class="text-sm text-gray-600 mt-1">
-              Usamos cookies e tecnologias semelhantes para melhorar sua experiência, analisar tráfego e personalizar anúncios (Google Ads, Meta).
-              Ao clicar em "Aceitar todos", você concorda com nossa <a href="politica-privacidade.html" class="text-primary-600 hover:underline font-medium">Política de Privacidade</a>.
+            <p id="cookie-desc" class="text-xs text-gray-600 leading-snug">
+              Usamos cookies para melhorar sua experiência, analisar tráfego e personalizar anúncios.
+              <a href="politica-privacidade.html" class="text-primary-600 hover:underline font-medium">Saiba mais</a>.
             </p>
           </div>
         </div>
-        <div class="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-          <button id="cookie-accept" class="btn-whatsapp px-6 py-2.5 text-sm font-semibold w-full sm:w-auto" aria-label="Aceitar todos os cookies">
-            Aceitar todos
+        <div class="flex flex-col sm:flex-row gap-2 w-full sm:w-auto shrink-0">
+          <button id="cookie-accept" class="btn-whatsapp px-3 py-1.5 text-xs font-semibold w-full sm:w-auto whitespace-nowrap" aria-label="Aceitar todos os cookies">
+            Aceitar
           </button>
-          <button id="cookie-reject" class="btn-outline px-6 py-2.5 text-sm font-semibold w-full sm:w-auto bg-white text-gray-700 border-gray-300 hover:bg-gray-50" aria-label="Rejeitar cookies não essenciais">
-            Rejeitar não essenciais
+          <button id="cookie-reject" class="btn-outline px-3 py-1.5 text-xs font-semibold w-full sm:w-auto bg-white text-gray-700 border-gray-300 hover:bg-gray-50 whitespace-nowrap" aria-label="Rejeitar cookies não essenciais">
+            Rejeitar
           </button>
-          <button id="cookie-settings" class="text-sm text-gray-500 hover:text-gray-700 font-medium w-full sm:w-auto" aria-label="Configurar preferências">
+          <button id="cookie-settings" class="text-xs text-gray-500 hover:text-gray-700 font-medium w-full sm:w-auto whitespace-nowrap" aria-label="Configurar preferências">
             Personalizar
           </button>
         </div>
       </div>
-      <div id="cookie-settings-panel" class="hidden mt-4 pt-4 border-t border-gray-200" role="region" aria-label="Configurações detalhadas de cookies">
-        <div class="space-y-3">
+      <div id="cookie-settings-panel" class="hidden mt-3 pt-3 border-t border-gray-200" role="region" aria-label="Configurações detalhadas de cookies">
+        <div class="space-y-2">
           <div class="flex items-center justify-between">
             <div>
-              <p class="font-medium text-gray-900">Cookies essenciais</p>
-              <p class="text-xs text-gray-500">Necessários para o funcionamento do site (sessão, segurança). Não podem ser desativados.</p>
+              <p class="font-medium text-xs text-gray-900">Essenciais</p>
+              <p class="text-[10px] text-gray-500">Necessários para o funcionamento do site.</p>
             </div>
-            <input type="checkbox" checked disabled class="w-5 h-5 text-primary-600 rounded" aria-label="Cookies essenciais ativados">
+            <input type="checkbox" checked disabled class="w-4 h-4 text-primary-600 rounded" aria-label="Cookies essenciais ativados">
           </div>
           <div class="flex items-center justify-between">
             <div>
-              <p class="font-medium text-gray-900">Analytics (GA4)</p>
-              <p class="text-xs text-gray-500">Nos ajudam a entender como você usa o site para melhorar a experiência.</p>
+              <p class="font-medium text-xs text-gray-900">Analytics (GA4)</p>
+              <p class="text-[10px] text-gray-500">Entender uso do site para melhorar.</p>
             </div>
-            <input type="checkbox" id="cookie-analytics" checked class="w-5 h-5 text-primary-600 rounded" aria-label="Cookies de analytics">
+            <input type="checkbox" id="cookie-analytics" checked class="w-4 h-4 text-primary-600 rounded" aria-label="Cookies de analytics">
           </div>
           <div class="flex items-center justify-between">
             <div>
-              <p class="font-medium text-gray-900">Marketing (Google Ads, Meta Pixel)</p>
-              <p class="text-xs text-gray-500">Usados para mostrar anúncios relevantes e medir conversões de tráfego pago.</p>
+              <p class="font-medium text-xs text-gray-900">Marketing (Ads, Meta)</p>
+              <p class="text-[10px] text-gray-500">Anúncios relevantes e medição de conversão.</p>
             </div>
-            <input type="checkbox" id="cookie-marketing" checked class="w-5 h-5 text-primary-600 rounded" aria-label="Cookies de marketing">
+            <input type="checkbox" id="cookie-marketing" checked class="w-4 h-4 text-primary-600 rounded" aria-label="Cookies de marketing">
           </div>
-          <button id="cookie-save-prefs" class="btn-primary w-full sm:w-auto mt-2">Salvar preferências</button>
+          <button id="cookie-save-prefs" class="btn-primary w-full sm:w-auto mt-1 px-3 py-1.5 text-xs">Salvar</button>
         </div>
       </div>
     </div>
@@ -1458,6 +1455,16 @@
         applyConsent(consent);
         hideBanner();
       });
+
+      // Reopen button (footer link)
+      const reopenBtn = document.getElementById('cookie-reopen');
+      if (reopenBtn) {
+        reopenBtn.addEventListener('click', () => {
+          settingsPanel.classList.remove('hidden');
+          settingsBtn.setAttribute('aria-expanded', 'true');
+          showBanner();
+        });
+      }
 
       // Initialize on DOM ready
       if (document.readyState === 'loading') {
