@@ -2,9 +2,9 @@
 
 ## Contexto
 **Data de início:** 01/12/2026
-**Projeto:** Landing Page para Fechadura Digital RJ
-**Marca complementar da:** Majtec Serviços
-**Site atual:** https://fechaduradigitalrj.com.br (blog WordPress)
+**Projeto:** Landing Page para Majtec Serviços (fechaduras digitais)
+**Marca:** Majtec Serviços
+**Site atual:** https://fechaduradigitalrj.com.br (blog WordPress — marca complementar)
 **Objetivo:** Substituir/Complementar o blog com landing page de alta conversão para serviços de fechaduras digitais
 
 ## Decisões Técnicas

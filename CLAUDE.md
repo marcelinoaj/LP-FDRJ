@@ -1,7 +1,7 @@
 # Instruções do Projeto — LP-FDRJ
 
 ## Visão Geral
-Landing Page para **Fechadura Digital RJ** (marca complementar da Majtec Serviços).
+Landing Page para **Majtec Serviços** (serviços de fechaduras digitais).
 - Site oficial: https://fechaduradigitalrj.com.br
 - Blog integrado à estratégia Majtec
 - Foco: conversão de leads para serviços de fechaduras digitais

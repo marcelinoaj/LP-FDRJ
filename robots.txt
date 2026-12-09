@@ -1,4 +1,4 @@
-# robots.txt for Fechadura Digital RJ
+# robots.txt for Majtec Serviços
 # https://fdrj.majtecservicos.com.br
 
 User-agent: *
