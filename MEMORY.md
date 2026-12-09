@@ -105,6 +105,18 @@
   - **Removido FAQ** "Fazem manutenção?" (Majtec não faz manutenção, só instalação)
   - Texto "Suporte Pós-Instalação" ajustado: "manutenção" → "orientação"
   - JSON-LD FAQPage sincronizado (5 perguntas)
+- **08/12/2026 (analytics & ads)**:
+  - **GA4** (G-9S7NT55ZN8) + **Meta Pixel** (1332948245019089) integrados
+  - **Google Ads** (AW-11471155723) com conversão `phone_call` disparada em cliques WhatsApp
+  - **Consent Mode v2** (gtag consent default denied para analytics_storage, ad_storage, ad_user_data)
+- **08/12/2026 (LGPD)**:
+  - **Cookie Consent Banner** granular: Essenciais (sempre), Analytics (GA4), Marketing (Google Ads + Meta)
+  - Banner com Accept/Reject/Customize + localStorage persistência + botão flutuante reabrir
+  - Sincronizado com Consent Mode v2 (updateConsent ao aceitar/rejeitar)
+- **08/12/2026 (páginas legais)**:
+  - Criado `politica-privacidade.html` (LGPD completa: controlador, finalidades, bases legais, direitos Art. 18, retenção, cookies, segurança, transferência internacional, contato DPO)
+  - Criado `termos-uso.html` (aceitação, uso permitido, propriedade intelectual, isenção, limitação responsabilidade, links terceiros, garantia serviços, privacidade, alterações, lei/foro)
+  - Links adicionados no Footer e no Cookie Banner
 
 ## Próximos Passos
 1. [x] Definir stack tecnológica (HTML + Tailwind CDN, GitHub Pages, WhatsApp direto)
@@ -115,10 +127,13 @@
 6. [x] Criar assets placeholder (logos marcas, thumbs instalações, favicons, manifest)
 7. [x] Criar robots.txt, sitemap.xml, GitHub Actions deploy.yml
 8. [x] **Integrar assets reais** (fotos instalações WebP, logo Majtec favicons/og-image, hero illustration)
-9. [ ] Testes: Lighthouse, validação HTML (W3C), responsivo (320/768/1024/1440), acessibilidade (axe-core/WAVE)
-10. [ ] Deploy GitHub Pages + domínio customizado (fdrj.majtecservicos.com.br)
-11. [ ] Configurar Google Search Console + Google Meu Negócio
-12. [ ] Validar JSON-LD no Rich Results Test
+9. [x] **Analytics & Ads**: GA4 + Meta Pixel + Google Ads (conversão WhatsApp) + Consent Mode v2
+10. [x] **LGPD**: Cookie Consent Banner granular + Consent Mode v2 sincronizado
+11. [x] **Páginas legais**: `politica-privacidade.html` + `termos-uso.html`
+12. [ ] Testes: Lighthouse, validação HTML (W3C), responsivo (320/768/1024/1440), acessibilidade (axe-core/WAVE)
+13. [ ] Deploy GitHub Pages + domínio customizado (fdrj.majtecservicos.com.br)
+14. [ ] Configurar Google Search Console + Google Meu Negócio
+15. [ ] Validar JSON-LD no Rich Results Test
 
 ## Riscos / Pontos de Atenção
 - Não confundir com projeto MagiServe (CRM/ERP) - este é apenas landing page
