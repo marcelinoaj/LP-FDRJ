@@ -11,7 +11,7 @@ Landing Page para **Majtec Serviços** (serviços de fechaduras digitais).
 - [x] **Estilização**: Tailwind CSS via CDN (Play CDN)
 - [x] **Hospedagem**: GitHub Pages (domínio custom: fdrj.majtecservicos.com.br)
 - [x] **Leads/Contato**: WhatsApp direto (`wa.me/5521982531417`) — sem formulário/backend
-- [x] **Ícones**: Lucide via CDN (`<script src="https://unpkg.com/lucide@latest">`)
+- [x] **Ícones**: Lucide inline SVG sprite (sem CDN, 19 ícones, ~3KB)
 - [x] **Fonte**: Inter / Outfit via Google Fonts (`<link rel="preconnect" href="https://fonts.googleapis.com">`)
 - [x] **Imagens**: WebP otimizadas, lazy-loading nativo, hospedadas no repo `/assets/img/`
 

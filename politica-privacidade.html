@@ -39,8 +39,6 @@
     }
   </script>
 
-  <!-- Lucide -->
-  <script src="https://unpkg.com/lucide@latest" defer></script>
 
   <style>
     .prose { max-width: 65ch; }
@@ -54,6 +52,11 @@
 </head>
 <body class="bg-white text-gray-900 antialiased">
   <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Lucide Icons Inline Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <symbol id="arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></symbol>
+  </svg>
 
   <header class="bg-primary-950 text-white py-6">
     <div class="max-w-4xl mx-auto px-4 text-center">
@@ -155,7 +158,7 @@
 
       <div class="text-center mt-12">
         <a href="index.html" class="btn-whatsapp inline-flex">
-          <i data-lucide="arrow-left" class="w-5 h-5 mr-2"></i>
+          <svg class="w-5 h-5 mr-2" aria-hidden="true"><use xlink:href="#arrow-left"></use></svg>
           Voltar para a página inicial
         </a>
       </div>
@@ -169,10 +172,5 @@
     </div>
   </footer>
 
-  <script>
-    document.addEventListener("DOMContentLoaded", function() {
-      if (typeof lucide !== "undefined") lucide.createIcons();
-    });
-  </script>
 </body>
 </html>
