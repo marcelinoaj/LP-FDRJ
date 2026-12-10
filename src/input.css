@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles from index.html */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-gray-900 antialiased;
+  }
+  .skip-link {
+    @apply absolute -top-10 left-4 bg-primary-600 text-white px-4 py-2 rounded-lg z-50 transition-all duration-200;
+  }
+  .skip-link:focus {
+    @apply top-4;
+  }
+}
+
+@layer components {
+  .btn-whatsapp {
+    @apply inline-flex items-center justify-center gap-2 bg-whatsapp text-white px-6 py-3 rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl hover:bg-green-600 transition-all duration-200 border-0 cursor-pointer;
+  }
+  .btn-whatsapp:focus-visible {
+    @apply outline-none ring-2 ring-whatsapp ring-offset-2;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-shadow duration-300;
+  }
+  .section-title {
+    @apply font-heading text-3xl md:text-4xl font-bold text-primary-950 text-center mb-4;
+  }
+  .section-subtitle {
+    @apply text-lg text-gray-600 text-center max-w-2xl mx-auto mb-12;
+  }
+  .whatsapp-float {
+    @apply fixed bottom-6 right-6 z-40;
+  }
+  .whatsapp-bar {
+    @apply fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 shadow-lg px-4 py-3 z-40 md:hidden;
+  }
+  .cookie-banner {
+    @apply fixed bottom-4 left-4 right-4 md:left-auto md:right-4 md:bottom-4 md:max-w-md z-50 bg-white rounded-xl shadow-xl border border-gray-200 transform translate-y-full transition-transform duration-300;
+  }
+  .cookie-banner.visible {
+    @apply translate-y-0;
+  }
+  .faq-item summary {
+    @apply list-none cursor-pointer flex items-center justify-between p-4 bg-gray-50 rounded-xl border border-gray-100;
+  }
+  .faq-item summary::-webkit-details-marker {
+    @apply hidden;
+  }
+  .faq-item[open] summary {
+    @apply border-primary-200 bg-primary-50;
+  }
+  .faq-icon {
+    @apply transition-transform duration-200;
+  }
+  .faq-item[open] .faq-icon {
+    @apply rotate-180;
+  }
+  .lightbox {
+    @apply fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-sm;
+  }
+  .lightbox.open {
+    @apply flex;
+  }
+  .lightbox-img {
+    @apply max-w-[90vw] max-h-[80vh] rounded-lg shadow-2xl;
+  }
+  .lightbox-close,
+  .lightbox-prev,
+  .lightbox-next {
+    @apply absolute text-white/80 hover:text-white transition-colors p-2 rounded-full bg-black/30;
+  }
+  .lightbox-close {
+    @apply top-6 right-6;
+  }
+  .lightbox-prev {
+    @apply left-6 top-1/2 -translate-y-1/2;
+  }
+  .lightbox-next {
+    @apply right-6 top-1/2 -translate-y-1/2;
+  }
+  .lightbox-counter {
+    @apply absolute bottom-6 left-1/2 -translate-x-1/2 text-white/70 text-sm;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+  .drop-shadow-2xl {
+    filter: drop-shadow(0 25px 25px rgba(0, 0, 0, 0.15));
+  }
+}
+
+/* Respeita preferência de movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Prose styles for policy pages */
+.prose {
+  max-width: 65ch;
+}
+.prose h2 {
+  @apply font-heading text-2xl font-bold text-primary-950 mt-10 mb-4 pt-4 border-t border-gray-100;
+}
+.prose h3 {
+  @apply font-heading text-xl font-semibold text-primary-900 mt-8 mb-3;
+}
+.prose p {
+  @apply text-gray-700 leading-relaxed mb-4;
+}
+.prose ul {
+  @apply list-disc list-inside text-gray-700 mb-4 space-y-2;
+}
+.prose ol {
+  @apply list-decimal list-inside text-gray-700 mb-4 space-y-2;
+}
+.prose a {
+  @apply text-primary-600 hover:underline;
+}
+.prose strong {
+  @apply font-semibold text-gray-900;
+}
+.prose table {
+  @apply w-full text-sm mb-6 border-collapse;
+}
+.prose th,
+.prose td {
+  @apply p-3 border border-gray-200;
+}
+.prose th {
+  @apply font-semibold bg-gray-50;
+}
